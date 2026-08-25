@@ -81,6 +81,10 @@ git log -1 --oneline
 Responda em até quatro linhas:
 
 1. Quem iniciou a requisição e quem respondeu?
+O cliente usando o navegador fez a requisição, e o servidor local respondeu com os arquivos da aplicação.
 2. Qual é a diferença entre o arquivo HTML e o DOM observado no navegador?
+HTML não se altera, da forma que ele foi salvo no disco, assim ficará. DOM é a representação em memória criada pelo navegador em forma de árvore de objetos a partir desse HTML, sendo dinâmico, pode ser alterado em tempo de execução via JavaScript.
 3. Qual evidência prova que a equipe concluiu o primeiro incremento?
+O commit registrado "atualizar conteúdo e estilo da página de inscrição para a Ordem Jedi.", visto atraves do "git log -1 --oneline"
 4. Qual rota de execução a dupla utilizou: npm/npx ou Python?
+npm/npx [npx serve .]
