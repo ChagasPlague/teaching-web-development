@@ -1,22 +1,27 @@
 <template>
   <article class="project-card">
-    <p class="label">Desafio inicial</p>
-    <h2>Problema observado</h2>
-    <p>Como tornar as informações do projeto mais claras para a comunidade?</p>
-    <button type="button">Marcar interesse</button>
+    <p class="label">Alerta da galáxia</p>
+    <h2>O lado sombrio da força precisa de você!</h2>
+    <p>Venha para o lado vencedor, filho. A galaxia não vai se escurecer sozinha!</p>
+    <button type="button">Pegar no sabre Sith</button>
   </article>
 </template>
 
 <style scoped>
 .project-card {
-  padding: 24px;
-  background: #f4f7f5;
-  border-left: 8px solid #1f8f3a;
+  padding: 28px;
+  background: #211d22;
+  border: 1px solid #4c3037;
+  border-left: 8px solid #d7192a;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
 }
 
 .project-card h2 {
   margin: 0;
-  color: #123d27;
+  color: #f1e7e1;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.55rem, 5vw, 2.2rem);
+  line-height: 1.15;
 }
 
 .project-card > p:not(.label) {
@@ -26,7 +31,7 @@
 
 .label {
   margin: 0 0 8px;
-  color: #316b47;
+  color: #ff5964;
   font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -37,17 +42,17 @@ button {
   padding: 12px 18px;
   color: #ffffff;
   font-weight: 700;
-  background: #005c2e;
-  border: 0;
+  background: #b51222;
+  border: 1px solid #ff5964;
   border-radius: 4px;
 }
 
 button:hover {
-  background: #004522;
+  background: #e01c2d;
 }
 
 button:focus-visible {
-  outline: 3px solid #f3c623;
+  outline: 3px solid #ff9ba1;
   outline-offset: 3px;
 }
 </style>

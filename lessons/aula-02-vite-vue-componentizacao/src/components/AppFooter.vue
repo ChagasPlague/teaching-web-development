@@ -1,6 +1,6 @@
 <template>
   <footer class="app-footer">
-    <small>Desenvolvimento de Sistemas Web · IFMA · 2026</small>
+    <small>Desenvolvimento de Sistemas Web · Conselho Sith · 2026</small>
   </footer>
 </template>
 
@@ -8,8 +8,9 @@
 .app-footer {
   margin-top: 24px;
   padding-top: 16px;
-  color: #5f6b65;
-  border-top: 1px solid #d9e2dc;
+  color: #b8aeb3;
+  border-top: 1px solid #4c3037;
+  text-align: center;
 }
 </style>
 

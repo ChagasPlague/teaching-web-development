@@ -1,9 +1,9 @@
 :root {
-  color: #1f2933;
-  font-family: Arial, sans-serif;
+  color: #f1e7e1;
+  font-family: 'Trebuchet MS', sans-serif;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  background: #ffffff;
+  background: #100e12;
 }
 
 * {
@@ -14,7 +14,9 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background: #ffffff;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(164, 17, 31, 0.22), transparent 28rem),
+    linear-gradient(135deg, #100e12 0%, #1a151b 55%, #0d0b0f 100%);
 }
 
 button {

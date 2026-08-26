@@ -24,19 +24,19 @@
 <style scoped>
 .app-header {
   padding-block: 24px;
-  border-bottom: 1px solid #d9e2dc;
+  border-bottom: 1px solid #ffffff;
 }
 
 .app-header h1,
 .project-card h2 {
   margin: 0;
-  color: #123d27;
+  color: #44a773;
 }
 
 .eyebrow,
 .label {
   margin: 0 0 8px;
-  color: #1f8f3a;
+  color: #001304;
   font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -44,21 +44,21 @@
 
 .project-card {
   padding: 24px;
-  background: #f4f7f5;
-  border-left: 8px solid #1f8f3a;
+  background: #659b77;
+  border-left: 8px solid #445849;
 }
 
 button {
   padding: 12px 18px;
   color: #ffffff;
   font-weight: 700;
-  background: #005c2e;
+  background: #c3d8cd;
   border: 0;
 }
 
 .app-footer {
   margin-top: 24px;
-  color: #5f6b65;
+  color: #35c07a;
 }
 </style>
 

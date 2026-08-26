@@ -50,8 +50,11 @@ Siga esta ordem no editor:
 O arquivo [`docs/App-monolitico.vue`](./docs/App-monolitico.vue) reúne cabeçalho, card e rodapé em um único componente. Compare-o com o `src/App.vue` atual e responda:
 
 1. Quais responsabilidades foram separadas?
+O cabeçalho, o conteúdo principal e o rodapé foram divididos em componentes diferentes. O App.vue ficou responsável apenas por organizar essas partes.
 2. Que arquivos podem ser compreendidos isoladamente?
+AppHeader.vue, ProjectCard.vue e AppFooter.vue podem ser estudados e alterados separadamente, pois cada um possui uma função específica.
 3. Em que situação criar componentes demais também poderia atrapalhar?
+Quando partes muito pequenas são separadas sem necessidade. Isso espalha o código em muitos arquivos e torna mais difícil entender como a página funciona.
 
 ### Reconstrução guiada — rota npm
 
