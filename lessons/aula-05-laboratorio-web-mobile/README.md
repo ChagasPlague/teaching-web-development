@@ -13,4 +13,4 @@ Node >=22.13. Execute npm ci, npm test, npm run build e npm run preview. Abra ht
 - Conceitos para revisar: useState mantém estado da instância; onChangeText atualiza a entrada; React Native Web renderiza o TSX no navegador; Expo permite execução nativa em ambiente compatível.
 - Para reproduzir o roteiro oficial, visite o [laboratório do professor](https://thalesvalente.github.io/teaching-web-development/lessons/aula-05-laboratorio-web-mobile/). Esta implementação não substitui a ficha, os quizzes, o placar oficial nem o teste presencial das duas prévias.
 
-Os testes de lógica foram adicionados. Build, teste visual e conferência de XP no portal permanecem sem verificação. Não foram criados relatórios de evidências fictícias.
+Os testes de lógica publicados foram executados em JavaScript: cinco grupos e 15 verificações passaram. O build, o teste visual e conferência de XP no portal permanecem sem verificação. Não foram criados relatórios de evidências fictícias.
