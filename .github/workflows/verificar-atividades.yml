@@ -1,0 +1,57 @@
+name: Verificação das atividades Web
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  vue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: lessons/aula-02-vite-vue-componentizacao
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: node tests/validacao.test.mjs
+      - run: npm run build
+      - name: Preparar navegador fora do projeto
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ifma-browser" playwright
+          "$RUNNER_TEMP/ifma-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verificador oficial da Missão 04
+        run: |
+          export IFMA_PLAYWRIGHT_MODULE="$RUNNER_TEMP/ifma-browser/node_modules/playwright/index.mjs"
+          npm run dev -- --host 127.0.0.1 > "$RUNNER_TEMP/vite.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:5173/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node course/runner.mjs check 04
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: checker-web-04
+          path: lessons/aula-02-vite-vue-componentizacao/docs/entregas/missao-04/checker-04.json
+          if-no-files-found: warn
+  laboratorio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: lessons/aula-05-implementacao-aluno
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
