@@ -10,3 +10,7 @@ Projetos de estudo do IFMA.
 O projeto Vue preserva o tema anterior e inclui interesses e sugestões. O laboratório tem componente React Native compartilhado e prévias de estado independente. As verificações de lógica passaram (9 no Vue e 15 no laboratório); build, testes visuais e conferência no portal oficial ainda não foram realizados.
 
 [Material do professor](https://github.com/thalesvalente/teaching-web-development)
+
+## Roteiros das atividades
+
+[Índice por aula, objetivos e enunciados oficiais](docs/roteiros/README.md). Os roteiros são referências de estudo e não substituem os registros de testes e entregas.
