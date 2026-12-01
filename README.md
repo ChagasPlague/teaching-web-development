@@ -25,3 +25,10 @@ O projeto Vue preserva o tema anterior e inclui interesses e sugestões. O labor
 - [Guia origin/upstream](docs/GUIA_ALUNO_ORIGIN_UPSTREAM.md)
 
 As aulas 01 e 02 mantêm o trabalho personalizado. A pasta oficial da Aula 05 foi recebida integralmente; a implementação de estudo anterior foi preservada em `lessons/aula-05-implementacao-aluno/`, sem alterar os arquivos do laboratório oficial. Testes do portal e execução do build ainda não verificados.
+
+## Revisão e continuação
+
+- [Guia de revisão das aulas 01–04](lessons/aula-02-vite-vue-componentizacao/docs/GUIA-REVISAO.md)
+- [Aula 05 — rascunho para retomar no laboratório oficial](lessons/aula-05-laboratorio-web-mobile/trabalho-aluno/README.md)
+
+O rascunho da Aula 05 tem as configurações das missões aplicadas, sem declarar XP nem evidências de execução. A ficha e os quizzes são conferidos no portal.
