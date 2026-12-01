@@ -1,9 +1,23 @@
+<script setup>
+import { ref } from 'vue'
+const props = defineProps({ titulo: String, descricao: String })
+const emit = defineEmits(['interesse'])
+const marcado = ref(false)
+function marcar() {
+  if (marcado.value) return
+  marcado.value = true
+  emit('interesse', props.titulo)
+}
+</script>
+
 <template>
   <article class="project-card">
     <p class="label">Alerta da galáxia</p>
-    <h2>O lado sombrio da força precisa de você!</h2>
-    <p>Venha para o lado vencedor, filho. A galaxia não vai se escurecer sozinha!</p>
-    <button type="button">Pegar no sabre Sith</button>
+    <h2>{{ props.titulo }}</h2>
+    <p>{{ props.descricao }}</p>
+    <button type="button" :disabled="marcado" @click="marcar">
+      {{ marcado ? 'Interesse registrado' : 'Marcar interesse' }}
+    </button>
   </article>
 </template>
 
@@ -55,5 +69,6 @@ button:focus-visible {
   outline: 3px solid #ff9ba1;
   outline-offset: 3px;
 }
+button:disabled { opacity: 0.7; cursor: default; }
 </style>
 
